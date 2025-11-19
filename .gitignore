@@ -9,10 +9,10 @@
 !.yarn/plugins
 !.yarn/releases
 !.yarn/versions
-
+week1/*
 # testing
 /coverage
-
+*/__pycache__/*
 # next.js
 /.next/
 /out/
